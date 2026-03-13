@@ -1,4 +1,5 @@
 # Advanced Stock Price Prediction Model with LSTM & Technical Indicators
+![Stock Price Prediction Model](Stock_Price_Prediction_Model.png)
 
 ## Overview
 This project implements a **multivariate LSTM model** for stock price prediction using **technical indicators** and historical data from Yahoo Finance. R² ~0.89 on test data.
@@ -48,5 +49,6 @@ Raw Data → Technical Indicators → Scale → LSTM (50 units x2 + Dropout) →
 |--------|-----------|
 | R²     | 0.8932    |
 | RMSE   | 5.54      |
+
 
 **Production Ready** - Run on any ticker for accurate short-term predictions.
